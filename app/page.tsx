@@ -1,5 +1,21 @@
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/layout/Navbar";
+import FeatureCard from "@/components/features/FeatureCard";
+
+const features = [
+  {
+    title: "DSA Tracker",
+    description: "Track your DSA progress and identify areas for improvement."
+  },
+  {
+    title: "Resume Analyzer",
+    description: "Get insights on your resume and improve your chances of getting noticed."
+  },
+  {
+    title: "Company Tracker",
+    description: "Keep track of company applications and stay organized."
+  }
+];
 
 export default function Home() {
   return (
@@ -28,6 +44,13 @@ export default function Home() {
               Learn More
             </Button>
           </div>
+          {features.map((feature) => (
+            <FeatureCard
+              key={feature.title}
+              title={feature.title}
+              description={feature.description}
+            />
+          ))}
         </section>
         <section className="max-w-7xl mx-auto px-6 py-20">
           <h2 className="text-4xl text-center font-bold tracking-tight sm:text-5xl lg:text-5xl">
