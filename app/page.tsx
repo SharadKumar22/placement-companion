@@ -1,22 +1,27 @@
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/layout/Navbar";
 import FeatureCard from "@/components/features/FeatureCard";
+import { Building2, Calendar, FileText } from "lucide-react";
 
 const features = [
   {
+    icon: <Calendar className="h-8 w-8 text-primary" />,
     title: "DSA Tracker",
     description: "Track your DSA progress and identify areas for improvement."
   },
   {
+    icon: <FileText className="h-8 w-8 text-primary" />,
     title: "Resume Analyzer",
     description: "Get insights on your resume and improve your chances of getting noticed."
   },
   {
+    icon: <Building2 className="h-8 w-8 text-primary" />,
     title: "Company Tracker",
     description: "Keep track of company applications and stay organized."
   }
 ];
 
+        
 export default function Home() {
   return (
     <>
@@ -44,21 +49,24 @@ export default function Home() {
               Learn More
             </Button>
           </div>
-          {features.map((feature) => (
-            <FeatureCard
-              key={feature.title}
-              title={feature.title}
-              description={feature.description}
-            />
-          ))}
         </section>
         <section className="max-w-7xl mx-auto px-6 py-20">
           <h2 className="text-4xl text-center font-bold tracking-tight sm:text-5xl lg:text-5xl">
             Everything You Need
           </h2>
-          <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
+          <p className="mt-6 max-w-4xl mx-auto text-center text-lg text-muted-foreground">
             All the essential tools to prepare for placements in one place.
           </p>
+          <div className="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          {features.map((feature) => (
+            <FeatureCard
+              key={feature.title}
+              icon={feature.icon}
+              title={feature.title}
+              description={feature.description}
+            />
+          ))}
+          </div>
         </section>
       </main>
     </>
