@@ -67,8 +67,8 @@ export default function Home() {
           </p>
 
           <div className="mt-10 flex gap-4">
-            <Button size="lg">Get Started</Button>
-            <Button size="lg" variant="outline">
+            <Button size="lg" className="transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">Get Started</Button>
+            <Button size="lg" variant="outline" className="transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">
               Learn More
             </Button>
           </div>
@@ -116,6 +116,38 @@ export default function Home() {
             </div>
           </div>
         </section>
+        <section className="text-center">
+          <div className="mx-auto max-w-7xl px-6 py-20">
+            <h2 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-5xl">
+              Ready to Get Started?
+            </h2>
+            <p className="mt-2 mx-auto max-w-2xl text-lg text-muted-foreground">
+              Join Placement Companion today and take the first step towards your dream placement.
+            </p>
+            <Button size="lg" className="mt-8 transition-all duration-500 hover:-translate-y-1 hover:shadow-xl">
+              Get Started
+            </Button>
+          </div>
+        </section>
+        <footer className="bg-zinc-950">
+          <div className="mx-auto max-w-7xl py-6 text-center text-sm text-muted-foreground">
+            <h3 className="text-lg font-bold text-white">Placement Companion</h3>
+            <nav className="mt-2 mb-2 flex justify-center gap-6">
+              <a href="#" className="text-zinc-400 transition-colors hover:text-zinc-100">
+                Home
+              </a>
+
+              <a href="#" className="text-zinc-400 transition-colors hover:text-zinc-100">
+                Features
+              </a>
+
+              <a href="#" className="text-zinc-400 transition-colors hover:text-zinc-100">
+                Contact
+              </a>
+            </nav>
+            <p className="mt-4">&copy; {new Date().getFullYear()} Placement Companion. All rights reserved.</p>
+          </div>
+        </footer>
       </main>
     </>
   );
