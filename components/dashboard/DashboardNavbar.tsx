@@ -11,16 +11,16 @@ export default function DashboardNavbar() {
   const title = pageTitles[pathname] ?? "Dashboard";
 
   return (
-    <header className="flex h-16 items-center justify-between border-b bg-background px-6">
+    <header className="flex h-16 items-center justify-between border-b bg-background px-4 py-3 lg:px-6 lg:py-4">
       {/* Left */}
-      <h1 className="text-xl font-semibold">
+      <h1 className="flex-1 text-xl lg:text-2xl font-bold">
         {title}
       </h1>
 
       {/* Right */}
       <div>
-        <div className="flex items-center gap-3">
-          
+        <div className="flex items-center gap-2 lg:gap-3">
+
           <NavbarIconButton icon={Search} />
 
           <NavbarIconButton icon={Bell} />

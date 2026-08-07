@@ -15,7 +15,7 @@ export default function DashboardPage() {
             <WelcomeCard />
 
             {/* Stats */}
-            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
                 {stats.map((stat) => (
                     <StatsCard
                         key={stat.title}
@@ -25,17 +25,17 @@ export default function DashboardPage() {
             </div>
 
             {/* Main Dashboard Content */}
-            <div className="grid grid-cols-12 gap-6">
+            <div className="grid grid-cols-1 gap-6 xl:grid-cols-12">
 
                 {/* Left Section */}
-                <div className="col-span-8 space-y-6">
+                <div className="xl:col-span-8 space-y-6">
                     <ProgressCard />
 
                     <RecentActivity />
                 </div>
 
                 {/* Right Section */}
-                <div className="col-span-4 space-y-6">
+                <div className="xl:col-span-4 space-y-6">
                     <UpcomingInterviews />
 
                     <ResumeStatus />
