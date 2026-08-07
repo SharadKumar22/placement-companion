@@ -1,26 +1,50 @@
 import WelcomeCard from "@/components/dashboard/WelcomeCard";
 import StatsCard from "@/components/dashboard/StatsCard";
 import { stats } from "@/lib/mock/dashboard";
+import UpcomingInterviews from "@/components/dashboard/UpcomingInterviews";
+import ProgressCard from "@/components/dashboard/ProgressCard";
+import RecentActivity from "@/components/dashboard/RecentActivity";
+import QuickActions from "@/components/dashboard/QuickActions";
+import ResumeStatus from "@/components/dashboard/ResumeStatus";
 
 export default function DashboardPage() {
-  return (
-    <div className="space-y-6">
-      <div className="space-y-6">
+    return (
+        <div className="space-y-6">
 
-    {/* Welcome */}
-    <WelcomeCard />
+            {/* Welcome */}
+            <WelcomeCard />
 
-    {/* Stats */}
-    <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
-  {stats.map((stat) => (
-    <StatsCard
-      key={stat.title}
-      stat={stat}
-    />
-  ))}
-</div>
+            {/* Stats */}
+            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+                {stats.map((stat) => (
+                    <StatsCard
+                        key={stat.title}
+                        stat={stat}
+                    />
+                ))}
+            </div>
 
-</div>
-    </div>
-  );
+            {/* Main Dashboard Content */}
+            <div className="grid grid-cols-12 gap-6">
+
+                {/* Left Section */}
+                <div className="col-span-8 space-y-6">
+                    <ProgressCard />
+
+                    <RecentActivity />
+                </div>
+
+                {/* Right Section */}
+                <div className="col-span-4 space-y-6">
+                    <UpcomingInterviews />
+
+                    <ResumeStatus />
+
+                    <QuickActions />
+                </div>
+
+            </div>
+
+        </div>
+    );
 }
