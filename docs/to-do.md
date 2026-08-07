@@ -1,0 +1,1 @@
+->Installing Regraphs for Analytics page

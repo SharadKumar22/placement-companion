@@ -1,7 +1,15 @@
-export default function ResumePage() {
+import InterviewHero from "@/components/interviews/InterviewHero";
+import InterviewStats from "@/components/interviews/InterviewStats";
+import InterviewHistory from "@/components/interviews/InterviewHistory";
+
+export default function InterviewsPage() {
   return (
-    <div className="text-2xl font-semibold">
-      Interviews
+    <div className="space-y-6">
+      <InterviewHero />
+
+      <InterviewStats />
+
+      <InterviewHistory />
     </div>
   );
 }
