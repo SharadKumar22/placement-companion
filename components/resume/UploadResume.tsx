@@ -1,9 +1,10 @@
 import { FileUp } from "lucide-react";
 import { uploadResumeInfo } from "@/lib/mock/resume";
+import PageCard from "@/components/ui/PageCard";
 
 export default function UploadResume() {
   return (
-    <div className="rounded-2xl border bg-card p-6">
+    <PageCard>
       <h2 className="text-lg font-semibold">
         Upload Resume
       </h2>
@@ -29,6 +30,6 @@ export default function UploadResume() {
         </p>
 
       </div>
-    </div>
+    </PageCard>
   );
 }

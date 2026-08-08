@@ -1,9 +1,10 @@
 import { applications } from "@/lib/mock/applications";
 import ApplicationRow from "./ApplicationRow";
+import PageCard from "@/components/ui/PageCard";
 
 export default function ApplicationsTable() {
   return (
-    <div className="rounded-2xl border bg-card p-6">
+    <PageCard>
       <div className="space-y-4">
         {applications.map((application) => (
           <ApplicationRow
@@ -12,6 +13,6 @@ export default function ApplicationsTable() {
           />
         ))}
       </div>
-    </div>
+    </PageCard>
   );
 }

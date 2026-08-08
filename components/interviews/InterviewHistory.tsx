@@ -1,9 +1,10 @@
 import { interviewHistory } from "@/lib/mock/interviews";
 import InterviewHistoryItem from "./InterviewHistoryItem";
+import PageCard from "@/components/ui/PageCard";
 
 export default function InterviewHistory() {
     return (
-        <div className="rounded-2xl border bg-card p-6">
+        <PageCard>
             <h2 className="text-lg font-semibold">
                 Recent Interviews
             </h2>
@@ -19,6 +20,6 @@ export default function InterviewHistory() {
                     />
                 ))}
             </div>
-        </div>
+        </PageCard>
     );
 }

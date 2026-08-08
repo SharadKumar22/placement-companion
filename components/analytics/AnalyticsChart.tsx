@@ -1,8 +1,9 @@
 import { BarChart3 } from "lucide-react";
+import PageCard from "@/components/ui/PageCard";
 
 export default function AnalyticsChart() {
   return (
-    <div className="rounded-2xl border bg-card p-6">
+    <PageCard>
       <h2 className="text-lg font-semibold">
         Weekly Activity
       </h2>
@@ -18,6 +19,6 @@ export default function AnalyticsChart() {
           This chart will be available after backend integration.
         </p>
       </div>
-    </div>
+    </PageCard>
   );
 }

@@ -1,9 +1,10 @@
 import { skillsProgress } from "@/lib/mock/analytics";
 import SkillProgressItem from "./SkillProgressItem";
+import PageCard from "@/components/ui/PageCard";
 
 export default function SkillProgress() {
   return (
-    <div className="rounded-2xl border bg-card p-6">
+    <PageCard>
       <h2 className="text-lg font-semibold">
         Skills Progress
       </h2>
@@ -17,6 +18,6 @@ export default function SkillProgress() {
           />
         ))}
       </div>
-    </div>
+    </PageCard>
   );
 }

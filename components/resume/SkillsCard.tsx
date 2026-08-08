@@ -1,8 +1,9 @@
 import { skills } from "@/lib/mock/resume";
+import PageCard from "@/components/ui/PageCard";
 
 export default function SkillsCard() {
     return (
-        <div className="rounded-2xl border bg-card p-6">
+        <PageCard>
             <div className="flex items-center justify-between">
                 <h2 className="text-lg font-semibold">
                     Skills
@@ -23,6 +24,6 @@ export default function SkillsCard() {
                     </span>
                 ))}
             </div>
-        </div>
+        </PageCard>
     );
 }

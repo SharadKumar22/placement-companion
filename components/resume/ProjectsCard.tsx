@@ -1,9 +1,10 @@
 import { projects } from "@/lib/mock/resume";
 import ProjectItem from "./ProjectItem";
+import PageCard from "@/components/ui/PageCard";
 
 export default function ProjectsCard() {
     return (
-        <div className="rounded-2xl border bg-card p-6">
+        <PageCard>
             <div className="flex items-center justify-between">
                 <h2 className="text-lg font-semibold">
                     Projects
@@ -22,6 +23,6 @@ export default function ProjectsCard() {
                     />
                 ))}
             </div>
-        </div>
+        </PageCard>
     );
 }

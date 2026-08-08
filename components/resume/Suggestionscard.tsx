@@ -1,9 +1,10 @@
 import { suggestions } from "@/lib/mock/resume";
 import { Lightbulb } from "lucide-react";
+import PageCard from "@/components/ui/PageCard";
 
 export default function SuggestionsCard() {
     return (
-        <div className="rounded-2xl border bg-card p-6">
+        <PageCard>
             <h2 className="text-lg font-semibold">
                 Suggestions
             </h2>
@@ -22,6 +23,6 @@ export default function SuggestionsCard() {
                     </div>
                 ))}
             </div>
-        </div>
+        </PageCard>
     );
 }

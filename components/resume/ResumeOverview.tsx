@@ -1,8 +1,9 @@
 import { resumeOverview } from "@/lib/mock/resume";
+import PageCard from "@/components/ui/PageCard";
 
 export default function ResumeOverview() {
     return (
-        <div className="rounded-2xl border bg-card p-6">
+        <PageCard>
             <h2 className="text-lg font-semibold">
                 Resume Overview
             </h2>
@@ -40,6 +41,6 @@ export default function ResumeOverview() {
                 </div>
 
             </div>
-        </div>
+        </PageCard>
     );
 }
