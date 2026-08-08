@@ -2,7 +2,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 
 export default function SidebarHeader() {
     return (
-        <div className="border-b px-6 py-6">
+        <div className="flex h-20 items-center border-b px-6 py-6">
             <div className="flex items-center gap-4">
                 <Avatar className="h-12 w-12 rounded-xl">
                     <AvatarFallback className="rounded-xl bg-primary text-primary-foreground font-semibold">
