@@ -1,1 +1,2 @@
 ->Installing Regraphs for Analytics page
+->Search using command shadcn component
